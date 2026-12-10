@@ -2,7 +2,7 @@
 
 ## How does the pumping rate influence laser threshold? 
 
-I developed an interactive simulator that allows students to explore this phenomenon by adjusting the system parameters and observing the resulting behavior.
+I developed an interactive simulator that allows students to explore this phenomenon by adjusting the system parameters and observing the resulting behavior. If you are beginner choose guided experiment.
 
 <p align="center">
   <a href="https://bastianpd.github.io/lablaser-laser/">

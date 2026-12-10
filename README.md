@@ -23,6 +23,7 @@ Show what a laser is, how pumping creates population inversion, how stimulated e
 ## Sections
 01 Laser Fundamentals (generic simulator, unchanged) · 02 Types of Lasers (Krypton ion laser case study) · 03 Applications & Virtual Experiments (Kr⁺ applications, line selection, Kr II energy-level explorer). The Kr⁺ code lives in `src/lasers/krypton` and does **not** use the four-level model. Kr II data are cross-checked in tests: NIST level energies (Sugar & Musgrove 1991) reproduce the calculated wavelengths of Bridges & Chester, Appl. Opt. 4, 573 (1965) within 0.03 Å for the 9 included lines. Not implemented: Experiment 3 (optical system) and Experiment 4 (operating conditions), because no defensible quantitative model or sourced parameters were found. Future lasers (HeNe, excimer) can be added as new folders under `src/lasers`.
 
+#2. Technical details
 ## Technologies
 React 18, Vite 5, Vitest 2, jsdom + Testing Library (interface tests). Graphs are inline SVG (no Plotly). No backend.
 

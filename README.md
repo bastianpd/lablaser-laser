@@ -1,6 +1,14 @@
 # LaserLab - Interactive Laser Physics Simulator
 
-An educational, browser-only simulator of a four-level laser (React + Vite, plain JavaScript). It integrates the rate equations in real time and draws the energy levels, populations, emission processes and resonator **from the simulated state**. It is a teaching model, **not** a replacement for laser-design software or experimental characterization.
+## How does the pumping rate influence laser threshold? 
+
+I developed an interactive simulator that allows students to explore this phenomenon by adjusting the system parameters and observing the resulting behavior.
+
+<p align="center">
+  <a href="https://bastianpd.github.io/lablaser-laser/">
+    <img src="https://img.shields.io/badge/Launch%20Simulator-Visit%20LabLaser-1769AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch LabLaser Simulator">
+  </a>
+</p>
 
 ## Motivation and educational objectives
 Show what a laser is, how pumping creates population inversion, how stimulated emission amplifies light, why gain must exceed cavity loss (threshold), how lifetimes shape the dynamics, and why four-level lasers are easier to invert than three-level ones.
